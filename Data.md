@@ -1,1 +1,1 @@
-Esta carpeta contiene los siguientes archivos
+Esta carpeta contiene los archivos de datos auxiliares
